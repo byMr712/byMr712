@@ -71,6 +71,7 @@
 | **[MrOpenVPNClient](https://github.com/byMr712/MrOpenVPNClient)** | Бесплатный OpenVPN клиент для Android |
 | **[MrOpenVPNClientWindows](https://github.com/byMr712/MrOpenVPNClientWindows)** | Бесплатный OpenVPN клиент для Windows |
 | **[NXPatch-TrimuiBrickPro](https://github.com/byMr712/NXPatch-TrimuiBrickPro)** | Патч NX Redux на портативную консоль Trimui Brick Pro, расширяющий прошивку. |
+| **[Poznote-For-Android-Unofficial](https://github.com/byMr712/Poznote-For-Android-Unofficial)** | Неофициальное приложение PozNote для Android |
 | **[PozNoteForTosDockerEdition](https://github.com/byMr712/PozNoteForTosDockerEdition)** | Нативного приложения (TPK) для установки/настройки/управления контейнерами Poznote на вашем NAS под управлением TOS |
 | **[SteganoMIX](https://github.com/byMr712/SteganoMIX)** | Скрыть информацию в BMP-файле |
 

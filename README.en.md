@@ -71,6 +71,7 @@ Minecraft mod developer, applications, CLI tools author, and other software tool
 | **[MrOpenVPNClient](https://github.com/byMr712/MrOpenVPNClient)** | Free OpenVPN client for Android |
 | **[MrOpenVPNClientWindows](https://github.com/byMr712/MrOpenVPNClientWindows)** | Free OpenVPN client for Windows |
 | **[NXPatch-TrimuiBrickPro](https://github.com/byMr712/NXPatch-TrimuiBrickPro)** | NX Redux patch for the Trimui Brick Pro handheld console, which expands the firmware. |
+| **[Poznote-For-Android-Unofficial](https://github.com/byMr712/Poznote-For-Android-Unofficial)** | Unofficial PozNote app for Android |
 | **[PozNoteForTosDockerEdition](https://github.com/byMr712/PozNoteForTosDockerEdition)** | A native application (TPK) to install/configure/manage Poznote containers on your TOS-managed NAS |
 | **[SteganoMIX](https://github.com/byMr712/SteganoMIX)** | Hide information in BMP file |
 
