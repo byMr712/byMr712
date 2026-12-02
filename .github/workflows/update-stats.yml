@@ -180,6 +180,59 @@ jobs:
                 }
               }
 
+              // GitHub не учитывает коммиты в форках в contributionsCollection,
+              // поэтому отдельно суммируем коммиты пользователя в его форках.
+              let forkCommits = 0;
+              try {
+                const forkRepos = [];
+                let repoCursor = null;
+                while (true) {
+                  const repoPage = await github.graphql(`
+                    query($login: String!, $cursor: String) {
+                      user(login: $login) {
+                        repositories(first: 100, after: $cursor, ownerAffiliations: OWNER) {
+                          pageInfo { hasNextPage endCursor }
+                          nodes { nameWithOwner isFork defaultBranchRef { name } }
+                        }
+                      }
+                    }
+                  `, { login: username, cursor: repoCursor });
+                  const conn = repoPage.user.repositories;
+                  forkRepos.push(...conn.nodes.filter(r => r.isFork && r.defaultBranchRef));
+                  if (!conn.pageInfo.hasNextPage) break;
+                  repoCursor = conn.pageInfo.endCursor;
+                }
+
+                for (const repo of forkRepos) {
+                  const [owner, name] = repo.nameWithOwner.split('/');
+                  try {
+                    const commits = await github.paginate(github.rest.repos.listCommits, {
+                      owner,
+                      repo: name,
+                      author: username,
+                      since: '2023-01-01T00:00:00Z',
+                      per_page: 100
+                    });
+                    for (const c of commits) {
+                      const rawDate = c.commit?.author?.date || c.commit?.committer?.date;
+                      if (!rawDate) continue;
+                      const dLocal = new Date(new Date(rawDate).getTime() + tzOffsetMs);
+                      const dStr = dLocal.toISOString().slice(0, 10);
+                      if (daysMap[dStr] !== undefined) {
+                        daysMap[dStr] += 1;
+                        forkCommits++;
+                      }
+                    }
+                  } catch (err) {
+                    console.error(`Error fetching fork commits for ${repo.nameWithOwner}:`, err.message);
+                  }
+                }
+                console.log(`Fork commits counted: ${forkCommits} in ${forkRepos.length} forks`);
+              } catch (err) {
+                console.error('Error fetching fork repositories:', err.message);
+              }
+              totalCommits += forkCommits;
+
               const allDays = Object.keys(daysMap).sort().map(date => ({
                 date,
                 contributionCount: daysMap[date]
