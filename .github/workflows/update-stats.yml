@@ -2,7 +2,7 @@ name: Auto Update Profile Stats
 
 on:
   schedule:
-    - cron: '0 */2 * * *' # Каждые 2 часа
+    - cron: '17 */2 * * *' # Каждые 2 часа, не в начале часа (в :00 GitHub часто откладывает/дропает запуски)
   push:
     branches:
       - main
