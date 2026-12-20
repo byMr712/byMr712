@@ -164,7 +164,7 @@ async function fetchForkCommitDays(fullName) {
 }
 
 const WINDOW_QUERY = `
-  query($login: String!, $from: DateTime!, $to: DateTime!, $issueCursor: String, $prCursor: String, $reviewCursor: String) {
+  query($login: String!, $from: DateTime!, $to: DateTime!) {
     user(login: $login) {
       contributionsCollection(from: $from, to: $to) {
         totalCommitContributions
@@ -178,25 +178,6 @@ const WINDOW_QUERY = `
             }
           }
         }
-        issueContributions(first: 100, after: $issueCursor) {
-          pageInfo { hasNextPage endCursor }
-          nodes { occurredAt }
-        }
-        pullRequestContributions(first: 100, after: $prCursor) {
-          pageInfo { hasNextPage endCursor }
-          nodes {
-            occurredAt
-            pullRequest {
-              repository {
-                owner { login }
-              }
-            }
-          }
-        }
-        pullRequestReviewContributions(first: 100, after: $reviewCursor) {
-          pageInfo { hasNextPage endCursor }
-          nodes { occurredAt }
-        }
       }
     }
   }
@@ -205,56 +186,18 @@ const WINDOW_QUERY = `
 async function fetchContributionWindow(fromIso, toIso) {
   const result = {
     totalCommitContributions: 0,
-    commitsByRepository: [],
-    issueNodes: [],
-    prNodes: [],
-    reviewNodes: []
+    commitsByRepository: []
   };
 
-  let firstCall = true;
-  let issueCursor = null;
-  let prCursor = null;
-  let reviewCursor = null;
-  const pending = { issue: true, pr: true, review: true };
-
-  while (pending.issue || pending.pr || pending.review) {
-    const requested = { issue: pending.issue, pr: pending.pr, review: pending.review };
-    const data = await githubGraphql(WINDOW_QUERY, {
-      login: USERNAME,
-      from: fromIso,
-      to: toIso,
-      issueCursor: requested.issue ? issueCursor : null,
-      prCursor: requested.pr ? prCursor : null,
-      reviewCursor: requested.review ? reviewCursor : null
-    });
-    const cc = data?.user?.contributionsCollection;
-    if (!cc) throw new Error(`No contributionsCollection in response for ${fromIso}..${toIso}`);
-
-    if (firstCall) {
-      result.totalCommitContributions += cc.totalCommitContributions || 0;
-      result.commitsByRepository.push(...(cc.commitContributionsByRepository || []));
-      firstCall = false;
-    }
-
-    if (requested.issue) {
-      const conn = cc.issueContributions;
-      result.issueNodes.push(...(conn?.nodes || []));
-      pending.issue = !!conn?.pageInfo?.hasNextPage;
-      issueCursor = conn?.pageInfo?.endCursor || null;
-    }
-    if (requested.pr) {
-      const conn = cc.pullRequestContributions;
-      result.prNodes.push(...(conn?.nodes || []));
-      pending.pr = !!conn?.pageInfo?.hasNextPage;
-      prCursor = conn?.pageInfo?.endCursor || null;
-    }
-    if (requested.review) {
-      const conn = cc.pullRequestReviewContributions;
-      result.reviewNodes.push(...(conn?.nodes || []));
-      pending.review = !!conn?.pageInfo?.hasNextPage;
-      reviewCursor = conn?.pageInfo?.endCursor || null;
-    }
-  }
+  const data = await githubGraphql(WINDOW_QUERY, {
+    login: USERNAME,
+    from: fromIso,
+    to: toIso
+  });
+  const cc = data?.user?.contributionsCollection;
+  if (!cc) throw new Error(`No contributionsCollection in response for ${fromIso}..${toIso}`);
+  result.totalCommitContributions = cc.totalCommitContributions || 0;
+  result.commitsByRepository = cc.commitContributionsByRepository || [];
 
   return result;
 }
@@ -324,23 +267,6 @@ async function main() {
           const day = toLocalDateStr(node.occurredAt);
           if (daysMap[day] !== undefined) daysMap[day] += node.commitCount || 0;
         }
-      }
-      for (const item of window.issueNodes) {
-        if (!item.occurredAt) continue;
-        const day = toLocalDateStr(item.occurredAt);
-        if (daysMap[day] !== undefined) daysMap[day] += 1;
-      }
-      for (const item of window.prNodes) {
-        const owner = item.pullRequest?.repository?.owner?.login;
-        if (owner && owner.toLowerCase() === USERNAME.toLowerCase()) continue; // только внешние PR
-        if (!item.occurredAt) continue;
-        const day = toLocalDateStr(item.occurredAt);
-        if (daysMap[day] !== undefined) daysMap[day] += 1;
-      }
-      for (const item of window.reviewNodes) {
-        if (!item.occurredAt) continue;
-        const day = toLocalDateStr(item.occurredAt);
-        if (daysMap[day] !== undefined) daysMap[day] += 1;
       }
     }
   }
