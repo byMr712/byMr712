@@ -24,7 +24,7 @@
 |---|---|
 | **[AtlasMapExtended](https://github.com/byMr712/AtlasMapExtended-MinecraftMod)** | Форк мода на карту (мини карту) - Atlas Map, созданный с упором на портирование под другие версии и загрузчики |
 | **[BeezzCraftExtended](https://github.com/byMr712/BeezzCraftExtended-MinecraftMod)** | Колесо крафта для Minecraft 1.21–26.3. CTRL + ПКМ по предмету — всё, что из него крафтится |
-| **[BeezzKeysExtended](https://github.com/byMr712/BeezzKeysExtended-MinecraftMod)** | Мод для Minecraft 1.21 - 26.3: экран привязки клавиш в виде схематичного изображения клавиатуры - позволяет сразу увидеть, какие клавиши заняты, свободны или конфликтуют друг с другом. |
+| **[BeezzKeysExtended](https://github.com/byMr712/BeezzKeysExtended-MinecraftMod)** | Мод для привязки клавиш в виде схематичного изображения клавиатуры. |
 | **[MrFuelFix](https://github.com/byMr712/MrFuelFix-MinecraftMod)** | Легковесный мод исправляющий проблему с быстрой загрузкой топлива в печи по "Shift + ЛКМ" для Minecraft (Fabric) |
 | **[MrModded2Vanilla](https://github.com/byMr712/MrModded2Vanilla-MinecraftMod)** | Клиентский мод для Minecraft 1.21.4 (Fabric), устраняющий разногласия модифицированного клиента с пользовательскими серверами. |
 | **[MrMouseNavigation](https://github.com/byMr712/MrMouseNavigation-MinecraftMod)** | Клиентский мод для Minecraft (Fabric/NeoForge), добавляющий навигацию боковыми кнопками мыши в интерфейсах игры |

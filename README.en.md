@@ -24,7 +24,7 @@ Minecraft mod developer, applications, CLI tools author, and other software tool
 |---|---|
 | **[AtlasMapExtended](https://github.com/byMr712/AtlasMapExtended-MinecraftMod)** | Fork mod to map (mini map) - Atlas Map, created with an emphasis on porting to other versions and loaders |
 | **[BeezzCraftExtended](https://github.com/byMr712/BeezzCraftExtended-MinecraftMod)** | Crafting Wheel for Minecraft 1.21–26.3. CTRL + Right-click on an item — everything that can be crafted from it |
-| **[BeezzKeysExtended](https://github.com/byMr712/BeezzKeysExtended-MinecraftMod)** | Mod for Minecraft 1.21 - 26.3: The keybinding screen features a schematic representation of the keyboard, allowing you to immediately see which keys are assigned, available, or conflicting with each other. |
+| **[BeezzKeysExtended](https://github.com/byMr712/BeezzKeysExtended-MinecraftMod)** | A mod for keybinding in the form of a schematic image of a keyboard. |
 | **[MrFuelFix](https://github.com/byMr712/MrFuelFix-MinecraftMod)** | Lightweight mod fixes the problem with fast fuel loading into the furnace by "Shift + Paintwork" for Minecraft (Fabric) |
 | **[MrModded2Vanilla](https://github.com/byMr712/MrModded2Vanilla-MinecraftMod)** | A client mod for Minecraft 1.21.4 (Fabric) that resolves the modified client's disagreements with custom servers. |
 | **[MrMouseNavigation](https://github.com/byMr712/MrMouseNavigation-MinecraftMod)** | Client mod for Minecraft (Fabric/NeoForge), adding navigation with side mouse buttons in game interfaces |
