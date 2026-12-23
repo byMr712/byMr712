@@ -22,26 +22,14 @@ Minecraft mod developer, applications, CLI tools author, and other software tool
 
 | Mod | Description |
 |---|---|
-| **[AdaptiveTooltips](https://github.com/byMr712/AdaptiveTooltips-1.21.4-MinecraftMod)** | Build AdaptiveTooltips mod for Minecraft 1.21.4 |
 | **[AtlasMapExtended](https://github.com/byMr712/AtlasMapExtended-MinecraftMod)** | Fork mod to map (mini map) - Atlas Map, created with an emphasis on porting to other versions and loaders |
 | **[BeezzCraftExtended](https://github.com/byMr712/BeezzCraftExtended-MinecraftMod)** | Crafting Wheel for Minecraft 1.21–26.3. CTRL + Right-click on an item — everything that can be crafted from it |
 | **[BeezzKeysExtended](https://github.com/byMr712/BeezzKeysExtended-MinecraftMod)** | Mod for Minecraft 1.21 - 26.3: The keybinding screen features a schematic representation of the keyboard, allowing you to immediately see which keys are assigned, available, or conflicting with each other. |
-| **[Bountiful](https://github.com/byMr712/Bountiful-1.21.4-MinecraftMod)** | Build mod Bountiful for Minecraft 1.21.4 |
-| **[ExlineCoppeRequipment](https://github.com/byMr712/ExlineCoppeRequipment-1.21.4-MinecraftMod)** | Build ExlineCoppeRequipment mod for Minecraft 1.21.4 with spam correction in logs |
-| **[FancyToasts](https://github.com/byMr712/FancyToasts-1.21.4-MinecraftMod)** | Building a new version of the FancyToasts mod with fixes for Minecraft 1.21.4 |
-| **[MielonsTheSift](https://github.com/byMr712/MielonsTheSift-1.21.4-MinecraftMod)** | Mielon's The Sift Mod Build for Minecraft 1.21.4 |
-| **[MoreLapisLazuli](https://github.com/byMr712/MoreLapisLazuli-1.21.4-MinecraftMod)** | Build MoreLapisLazuli mod for Minecraft 1.21.4 |
-| **[MoreModernStructures](https://github.com/byMr712/MoreModernStructures-1.21.4-MinecraftMod)** | Mod for the generation of new buildings-structures in the world in the style of modern houses for Minecraft 1.21.4 |
 | **[MrFuelFix](https://github.com/byMr712/MrFuelFix-MinecraftMod)** | Lightweight mod fixes the problem with fast fuel loading into the furnace by "Shift + Paintwork" for Minecraft (Fabric) |
 | **[MrModded2Vanilla](https://github.com/byMr712/MrModded2Vanilla-MinecraftMod)** | A client mod for Minecraft 1.21.4 (Fabric) that resolves the modified client's disagreements with custom servers. |
 | **[MrMouseNavigation](https://github.com/byMr712/MrMouseNavigation-MinecraftMod)** | Client mod for Minecraft (Fabric/NeoForge), adding navigation with side mouse buttons in game interfaces |
 | **[MrRecipeEditor](https://github.com/byMr712/MrRecipeEditor-MinecraftMod)** | Mod adding a whole system of changing crafting recipes for Minecraft (Fabric) |
 | **[MrTrueRdpFix](https://github.com/byMr712/MrTrueRdpFix-MinecraftMod)** | Fix mouse control when playing Minecraft 1.21.x (Fabric & NeoForge) via Remote Desktop Protocol (RDP). |
-| **[Nvidium](https://github.com/byMr712/Nvidium-1.21.4-MinecraftMod)** | Build Nvidium mod for Minecraft 1.21.4 |
-| **[SimpleElytraHudExtended](https://github.com/byMr712/SimpleElytraHudExtended-1.21.4-MinecraftMod)** | Building a SimpleElytraHud mod for Minecraft 1.21.4 with support for eliters from mods |
-| **[Spears](https://github.com/byMr712/Spears-1.21.4-MinecraftMod)** | Spears Mod Build for Minecraft 1.21.4 |
-| **[StrawBed](https://github.com/byMr712/StrawBed-1.21.4-MinecraftMod)** | StrawBed BackPort Mod Build for Minecraft 1.21.4 |
-| **[Tiered](https://github.com/byMr712/Tiered-1.21.4-MinecraftMod)** | Tiered Mod Build for Minecraft 1.21.4 |
 | **[ViaFabricPlusLTS](https://github.com/byMr712/ViaFabricPlusLTS-MinecraftMod)** | Fork mod ViaFabricPlus for Minecraft (Fabric) with extended versions for connection |
 
 </details>
@@ -54,7 +42,7 @@ Minecraft mod developer, applications, CLI tools author, and other software tool
 |---|---|
 | **[AdminOnlyLoginIP](https://github.com/byMr712/AdminOnlyLoginIP-MinecraftPlugin)** | A plugin to bind an account to an IP address with login protection from another IP address on offline servers. |
 | **[DeathCooldownTimer](https://github.com/byMr712/DeathCooldownTimer-MinecraftPlugin)** | This plugin completely redesigns the death and rebirth system in Minecraft 1.21.X |
-| **[Rounds](https://github.com/byMr712/Rounds-MinecraftPlugin)** | Rounds mini-game plugin for minecraft server 1.20.4 <-> 26.3 |
+| **[Rounds](https://github.com/byMr712/Rounds-MinecraftPlugin)** | "Rounds" mini-game plugin for Minecraft server 1.20.4 <-> 26.4.1 |
 
 </details>
 

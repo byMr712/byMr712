@@ -22,26 +22,14 @@
 
 | Мод | Описание |
 |---|---|
-| **[AdaptiveTooltips](https://github.com/byMr712/AdaptiveTooltips-1.21.4-MinecraftMod)** | Сборка мода AdaptiveTooltips для Minecraft 1.21.4 |
 | **[AtlasMapExtended](https://github.com/byMr712/AtlasMapExtended-MinecraftMod)** | Форк мода на карту (мини карту) - Atlas Map, созданный с упором на портирование под другие версии и загрузчики |
 | **[BeezzCraftExtended](https://github.com/byMr712/BeezzCraftExtended-MinecraftMod)** | Колесо крафта для Minecraft 1.21–26.3. CTRL + ПКМ по предмету — всё, что из него крафтится |
 | **[BeezzKeysExtended](https://github.com/byMr712/BeezzKeysExtended-MinecraftMod)** | Мод для Minecraft 1.21 - 26.3: экран привязки клавиш в виде схематичного изображения клавиатуры - позволяет сразу увидеть, какие клавиши заняты, свободны или конфликтуют друг с другом. |
-| **[Bountiful](https://github.com/byMr712/Bountiful-1.21.4-MinecraftMod)** | Сборка мода Bountiful для Minecraft 1.21.4 |
-| **[ExlineCoppeRequipment](https://github.com/byMr712/ExlineCoppeRequipment-1.21.4-MinecraftMod)** | Сборка мода ExlineCoppeRequipment для Minecraft 1.21.4 с исправлением спама в логах |
-| **[FancyToasts](https://github.com/byMr712/FancyToasts-1.21.4-MinecraftMod)** | Сборка новой версии мода FancyToasts с исправлениями для Minecraft 1.21.4 |
-| **[MielonsTheSift](https://github.com/byMr712/MielonsTheSift-1.21.4-MinecraftMod)** | Сборка мода Mielon's The Sift для Minecraft 1.21.4 |
-| **[MoreLapisLazuli](https://github.com/byMr712/MoreLapisLazuli-1.21.4-MinecraftMod)** | Сборка мода MoreLapisLazuli для Minecraft 1.21.4 |
-| **[MoreModernStructures](https://github.com/byMr712/MoreModernStructures-1.21.4-MinecraftMod)** | Мод для генерации в мире новых построек-структур в стиле модерн домов для Minecraft 1.21.4 |
 | **[MrFuelFix](https://github.com/byMr712/MrFuelFix-MinecraftMod)** | Легковесный мод исправляющий проблему с быстрой загрузкой топлива в печи по "Shift + ЛКМ" для Minecraft (Fabric) |
 | **[MrModded2Vanilla](https://github.com/byMr712/MrModded2Vanilla-MinecraftMod)** | Клиентский мод для Minecraft 1.21.4 (Fabric), устраняющий разногласия модифицированного клиента с пользовательскими серверами. |
 | **[MrMouseNavigation](https://github.com/byMr712/MrMouseNavigation-MinecraftMod)** | Клиентский мод для Minecraft (Fabric/NeoForge), добавляющий навигацию боковыми кнопками мыши в интерфейсах игры |
 | **[MrRecipeEditor](https://github.com/byMr712/MrRecipeEditor-MinecraftMod)** | Мод добавления целую систему изменения рецептов крафта для Minecraft (Fabric) |
 | **[MrTrueRdpFix](https://github.com/byMr712/MrTrueRdpFix-MinecraftMod)** | Исправление управления мышью при игре в Minecraft 1.21.x (Fabric & NeoForge) через Remote Desktop Protocol (RDP). |
-| **[Nvidium](https://github.com/byMr712/Nvidium-1.21.4-MinecraftMod)** | Сборка мода Nvidium для Minecraft 1.21.4 |
-| **[SimpleElytraHudExtended](https://github.com/byMr712/SimpleElytraHudExtended-1.21.4-MinecraftMod)** | Сборка мода SimpleElytraHud для Minecraft 1.21.4 с поддержкой элитр из модов |
-| **[Spears](https://github.com/byMr712/Spears-1.21.4-MinecraftMod)** | Сборка мода Spears для Minecraft 1.21.4 |
-| **[StrawBed](https://github.com/byMr712/StrawBed-1.21.4-MinecraftMod)** | Сборка мода StrawBed BackPort для Minecraft 1.21.4 |
-| **[Tiered](https://github.com/byMr712/Tiered-1.21.4-MinecraftMod)** | Сборка мода Tiered для Minecraft 1.21.4 |
 | **[ViaFabricPlusLTS](https://github.com/byMr712/ViaFabricPlusLTS-MinecraftMod)** | Форк мода ViaFabricPlus для Minecraft (Fabric) с расширенными версиями для подключения |
 
 </details>
@@ -54,7 +42,7 @@
 |---|---|
 | **[AdminOnlyLoginIP](https://github.com/byMr712/AdminOnlyLoginIP-MinecraftPlugin)** | Плагин для привязки учетной записи к IP-адресу с защитой от входа с другого IP-адреса на офлайн-серверах. |
 | **[DeathCooldownTimer](https://github.com/byMr712/DeathCooldownTimer-MinecraftPlugin)** | Этот плагин полностью перерабатывает систему смерти и возрождения в Minecraft 1.21.X |
-| **[Rounds](https://github.com/byMr712/Rounds-MinecraftPlugin)** | Плагин мини-игры "Rounds" для майнкрафт сервера 1.20.4 <-> 26.3 |
+| **[Rounds](https://github.com/byMr712/Rounds-MinecraftPlugin)** | Плагин мини-игры "Rounds" для майнкрафт сервера 1.20.4 <-> 26.4.1 |
 
 </details>
 
