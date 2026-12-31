@@ -22,7 +22,7 @@ Minecraft mod developer, applications, CLI tools author, and other software tool
 
 | Mod | Description |
 |---|---|
-| **[AtlasMapExtended](https://github.com/byMr712/AtlasMapExtended-MinecraftMod)** | Fork mod to map (mini map) - Atlas Map, created with an emphasis on porting to other versions and loaders |
+| **[AtlasMapExtended](https://github.com/byMr712/AtlasMapExtended-MinecraftMod)** | A fork of the map (mini-map) mod – Atlas Map, created with a focus on adding functionality, as well as porting to other versions and launchers. |
 | **[BeezzCraftExtended](https://github.com/byMr712/BeezzCraftExtended-MinecraftMod)** | Crafting Wheel for Minecraft 1.21–26.3. CTRL + Right-click on an item — everything that can be crafted from it |
 | **[BeezzKeysExtended](https://github.com/byMr712/BeezzKeysExtended-MinecraftMod)** | A mod for keybinding in the form of a schematic image of a keyboard. |
 | **[MrFuelFix](https://github.com/byMr712/MrFuelFix-MinecraftMod)** | Lightweight mod fixes the problem with fast fuel loading into the furnace by "Shift + Paintwork" for Minecraft (Fabric) |

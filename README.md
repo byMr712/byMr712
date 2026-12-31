@@ -22,7 +22,7 @@
 
 | Мод | Описание |
 |---|---|
-| **[AtlasMapExtended](https://github.com/byMr712/AtlasMapExtended-MinecraftMod)** | Форк мода на карту (мини карту) - Atlas Map, созданный с упором на портирование под другие версии и загрузчики |
+| **[AtlasMapExtended](https://github.com/byMr712/AtlasMapExtended-MinecraftMod)** | Форк мода на карту (мини карту) - Atlas Map, созданный с упором на добавление функционала, а также портирование под другие версии и загрузчики |
 | **[BeezzCraftExtended](https://github.com/byMr712/BeezzCraftExtended-MinecraftMod)** | Колесо крафта для Minecraft 1.21–26.3. CTRL + ПКМ по предмету — всё, что из него крафтится |
 | **[BeezzKeysExtended](https://github.com/byMr712/BeezzKeysExtended-MinecraftMod)** | Мод для привязки клавиш в виде схематичного изображения клавиатуры. |
 | **[MrFuelFix](https://github.com/byMr712/MrFuelFix-MinecraftMod)** | Легковесный мод исправляющий проблему с быстрой загрузкой топлива в печи по "Shift + ЛКМ" для Minecraft (Fabric) |
